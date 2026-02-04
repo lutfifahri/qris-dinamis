@@ -35,7 +35,7 @@ This is a web-based tool to convert a static QRIS (Quick Response Code Indonesia
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your-username/qris-dinamis-generator.git
+    git clone https://github.com/your-username/qris-dinamis.git
     cd qris-dinamis-generator
     ```
 
